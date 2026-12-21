@@ -102,6 +102,8 @@ test.md, about-me.md를 만들며 git status로 Untracked → Staged → Unmodif
 
 13\. !!! 터미널에 >만 계속 나오면 따옴표가 닫히지 않은 것이다. Ctrl + C로 빠져나온다.
 
+
+
 어려웠던 점
 
 14\. 터미널 띄어쓰기를 틀려서 ls- al처럼 입력해 command not found 오류가 났다. 명령어와 옵션 사이에는 한 칸을 띄우고, -와 옵션 글자는 붙여 써야 한다.
@@ -110,5 +112,5 @@ test.md, about-me.md를 만들며 git status로 Untracked → Staged → Unmodif
 
 
 
-!!! 연습 연습 연습 실수로 인해 배다. 
+!!! 연습 연습 연습 반복되는 실수로 인해 뭐든 배운다. 
 
