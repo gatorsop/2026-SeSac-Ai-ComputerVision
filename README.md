@@ -169,7 +169,7 @@ git push
 
 ### Before
 
-> 교육 시작 전 나의 개발 경험과 학습 목표를 작성합니다.
+> 과정을 통해 자유롭게 git 바이브 코딩 + Claude Code를 익혀 한·영 홈페이지를 직접 만들고 GitHub Pages로 창업 페이지를 운영한다.
 
 ### During
 
