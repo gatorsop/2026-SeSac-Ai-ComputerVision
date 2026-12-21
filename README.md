@@ -169,7 +169,9 @@ git push
 
 ### Before
 
-> 과정을 통해 자유롭게 git 바이브 코딩 + Claude Code를 익혀 한·영 홈페이지를 직접 만들고 GitHub Pages로 창업 페이지를 운영한다.
+> 과정을 통해 자유롭게 git 바이브 코딩 + Claude Code를 창업 페이지를 운영한다.
+> 익혀 한·영 홈페이지를 직접 만들고 GitHub Pages로 운영한다 
+> 
 
 ### During
 
