@@ -6,7 +6,7 @@ VC (Visual Coding) Day 3 수업 정리
 
 강사: 윤희주 코치님
 
-사용 도구: Claude 데스크톱 앱, Claude Code
+사용 도구: Claude 데스크톱 앱, Claude Code,  VS code, Git/GitHub, 
 
 
 
