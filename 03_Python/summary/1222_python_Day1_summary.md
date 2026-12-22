@@ -33,11 +33,13 @@
 ## 학습 보조
 
 ### 1. WikiDocs
-- 수업 안내 도서: https://wikidocs.net/book/7014
+- 수업 안내 도서: [https://wikidocs.net/book/7014](https://wikidocs.net/7014)
 - 오늘 배운 부분(print, 주석, 변수)을 찾아 예제를 Colab에 직접 쳐서 실행한다.
 
 ### 2. 프로그래머스
-- 코딩테스트 연습: https://school.programmers.co.kr/learn/challenges
+- 코딩테스트 연습:
+- https://school.programmers.co.kr/learn/courses/30/lessons/120826?language=python3
+- https://school.programmers.co.kr/learn/challenges
 - **Lv.0(입문)** 문제를 하루 1~2개 푼다. 푼 뒤 다른 사람 풀이를 읽고 변수 이름과 PEP 8 스타일을 비교한다.
 
 ### 3. Reading: 1일 1장 연습
