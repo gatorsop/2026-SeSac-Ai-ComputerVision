@@ -1,4 +1,4 @@
-# Python Day 3 정리
+clear# Python Day 3 정리
 
 ## 1. 객체와 변수
 
